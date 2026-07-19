@@ -1,0 +1,6 @@
+{
+  "name": "Planck Lite",
+  "description": "Interactive quantum hardware simulation platform for solving curated optimization problems in the Bay Area, featuring live statevector simulator trajectories and Leaflet maps visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
